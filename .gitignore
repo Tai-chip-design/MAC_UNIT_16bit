@@ -1,0 +1,13 @@
+# ModelSim generated files
+work/
+vsim.wlf
+transcript
+
+# OpenLane generated runs
+openlane/MAC_UNIT_16bit/runs/
+
+# Python virtual environment
+.venv/
+
+# Logs
+*.log

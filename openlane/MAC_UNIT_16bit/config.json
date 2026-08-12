@@ -1,0 +1,10 @@
+{
+	"DESIGN_NAME" : "MAC_UNIT_16bit",
+	"VERILOG_FILES" : "dir::src/*.v",
+	"CLOCK_PORT" : "clk",
+	"CLOCK_PERIOD": 10,
+	"FP_PDN_CORE_RING" : true,
+	"PNR_SDC_FILE" : "dir::constraint.sdc",
+        "SIGNOFF_SDC_FILE" : "dir::constraint.sdc"
+}
+
